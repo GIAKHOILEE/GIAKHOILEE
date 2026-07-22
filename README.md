@@ -1,45 +1,144 @@
-<!-- Banner -->
+<div align="center">
 
-<h1 align="center">Hi, I'm Le Ha Gia Khoi 👋</h1>
-<p align="center">Back-end Developer</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=gradient&customColorList=12,20,24&text=Le%20Ha%20Gia%20Khoi&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer&descAlignY=58"/>
+
+<h3>
+Building scalable software with Go, Spring Boot, NestJS & TypeScript
+</h3>
+
+<p>
+Passionate about designing clean architecture, building reliable systems, and continuously learning modern software engineering.
+</p>
+
+<p>
+
+<a href="mailto:giakhoilee@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white">
+</a>
+
+<a href="https://github.com/GIAKHOILEE">
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white">
+</a>
+
+<a href="https://linkedin.com/in/le-ha-gia-khoi-10691327a">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white">
+</a>
+
+<!-- <a href="YOUR_PORTFOLIO">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white">
+</a> -->
+
+</p>
+
+</div>
 
 ---
 
-## 🛠️ Technology Stack
+## 👋 About Me
 
-<p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeORM-00597B?style=for-the-badge&logo=typeorm&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-</p>
+I'm **Le Ha Gia Khoi**, a Software Developer from Vietnam 🇻🇳 with a strong passion for building scalable, maintainable, and business-driven applications.
+
+I have experience developing ERP systems, multi-tenant SaaS platforms, booking systems, and enterprise web applications. My work focuses on writing clean code, designing maintainable architectures, and delivering software that solves real-world problems.
+
+Although my primary expertise is backend development, I'm always interested in exploring the broader software engineering landscape—from system design and cloud infrastructure to AI-assisted development and modern engineering workflows.
 
 ---
 
-## 👨‍💻 Soft Skills
-<p align="center">
-  🤝 Teamwork &nbsp; | &nbsp; 🧠 Critical Thinking &nbsp; | &nbsp; ⚡ Multi-tasking
-</p>
+## ⚡ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=go,java,ts,js,nodejs,nestjs,spring,postgres,mysql,mongodb,redis,docker,linux,git,githubactions,vscode,idea,postman&perline=9"/>
+
+</div>
 
 ---
 
-## 📫 Contact Me
-<p align="center">
-  <a href="mailto:giakhoilee@gmail.com">📧 Email</a> &nbsp;|&nbsp;
-  <a href="https://www.linkedin.com/in/giakhoilee">🔗 LinkedIn</a>
-</p>
+## 🚀 Featured Projects
+
+### 🏛 Parish Management SaaS
+
+A modern multi-tenant SaaS platform built for parish management.
+
+**Highlights**
+
+- Multi-tenant Architecture
+- Authentication & RBAC
+- Feature Flag System
+- Dashboard & Analytics
+- Internal Service Communication
+
+**Tech Stack**
+
+`Go` • `Spring Boot` • `PostgreSQL` • `Docker`
 
 ---
 
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GIAKHOILEE&show_icons=true&theme=radical" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GIAKHOILEE&layout=compact&theme=radical" alt="Top Languages" />
-</p>
+### 🎓 Pastoral Academy Platform
 
+Management platform for course registration, booking, and administration.
+
+**Highlights**
+
+- ERP System
+- Revenue Analytics
+- Dashboard APIs
+- Booking Platform
+- SQL Optimization
+
+**Tech Stack**
+
+`NestJS` • `MySQL` • `Redis`
+
+---
+
+## 💡 Interests
+
+```text
+Architecture Design
+Microservices
+Distributed Systems
+Cloud Native
+Clean Architecture
+High Performance APIs
+AI-Assisted Development
+```
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=GIAKHOILEE&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GIAKHOILEE&layout=compact&theme=github_dark&hide_border=true"/>
+
+</div>
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=GIAKHOILEE&theme=github-dark&hide_border=true"/>
+
+</div>
+
+---
+
+## 📈 Currently Learning
+
+- Go Ecosystem
+- Kubernetes
+- Distributed Systems
+- Cloud Native
+- System Design
+- Software Architecture
+
+---
+
+<div align="center">
+
+### 💬 *"Code is not just about making it work — it's about making it maintainable."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=gradient&customColorList=12,20,24"/>
+
+</div>
